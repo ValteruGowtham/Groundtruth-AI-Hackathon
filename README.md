@@ -189,6 +189,9 @@ cp .env.example .env
 
 # 5. Launch the app
 streamlit run app/main_app.py
+
+# Or use the launcher script
+python run_app.py
 ```
 
 ### 🌐 Access the App
@@ -196,6 +199,19 @@ streamlit run app/main_app.py
 Once running, open your browser to:
 - **Local:** `http://localhost:8501`
 - **Network:** Check terminal output for network URL
+
+### 🧪 Verify Setup
+
+Run the verification script to check your installation:
+
+```bash
+python verify_code.py
+```
+
+This validates:
+- ✅ All modules import correctly
+- ✅ Security best practices (no exposed API keys)
+- ✅ Required files present
 
 ---
 
@@ -212,9 +228,12 @@ automated-insight-engine/
 │   ├── insight_generator.py   # OpenAI integration
 │   ├── report_builder.py      # PowerPoint export
 │   └── config.py              # Configuration constants
-├── .env.example               # Environment template
+├── .env.example               # Environment template (safe placeholder)
 ├── .gitignore                 # Git exclusions
 ├── requirements.txt           # Python dependencies
+├── run_app.py                 # Convenience launcher script
+├── verify_code.py             # Code quality verification
+├── CHANGELOG.md               # Version history
 └── README.md                  # This file
 ```
 
